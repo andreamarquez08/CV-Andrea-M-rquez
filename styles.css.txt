@@ -1,0 +1,140 @@
+/* --- VARIABLES: Paleta de Color y Fuentes --- */
+:root {
+    --color-principal: #2C3E50;    /* Gris Carbón Oscuro (Títulos/Cabecera) */
+    --color-acento: #F39C12;      /* Oro Viejo (Énfasis/Botones) */
+    --color-fondo: #F7F9FB;       /* Blanco Roto (Fondo Base) */
+    --color-texto: #4A4A4A;       /* Gris Neutro (Párrafos) */
+    --fuente-titulos: 'Roboto', sans-serif;
+    --fuente-texto: 'Open Sans', sans-serif;
+}
+
+/* --- REINICIO DE PÁGINA BLANCA (Para que el tema no interfiera) --- */
+.site-header, .header-area, header[role="banner"], .sidebar, #secondary, .site-footer, .footer-area, footer[role="contentinfo"] {
+    display: none !important; 
+}
+.content-area, .site-main, #primary {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* --- ESTILOS GLOBALES Y DE FONDO --- */
+body {
+    background-color: var(--color-fondo); 
+    font-family: var(--fuente-texto);
+    color: var(--color-texto);
+    line-height: 1.6;
+}
+.cv-container {
+    max-width: 900px;
+    margin: 30px auto;
+    background-color: #ffffff; 
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08); 
+}
+.cv-container p, .cv-container ul, .cv-container li {
+    font-size: 1em;
+    color: var(--color-texto);
+}
+
+/* --- 1. CABECERA --- */
+.cv-header {
+    background-color: var(--color-principal);
+    color: #ffffff;
+    padding: 60px 30px;
+    text-align: center;
+		
+}
+.cv-header h1 {
+    font-family: var(--fuente-titulos);
+    font-weight: 900;
+    font-size: 2.8em;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+}
+.cv-header h3 {
+    font-weight: 400;
+    margin: 5px 0 20px 0;
+    font-size: 1.2em;
+}
+
+/* --- SOLUCIÓN VISIBILIDAD DE CONTACTO (¡ESTO RESUELVE EL PROBLEMA!) --- */
+.contacto-header-link {
+    color: var(--color-acento) !important; /* Forzamos el color Oro Viejo */
+    font-weight: 600 !important; /* Lo hacemos más grueso */
+    text-decoration: none;
+}
+/* Esto asegura que los enlaces de contacto se vean bien */
+.cv-header p a {
+    color: var(--color-acento) !important; 
+}
+
+/* --- 2. SECCIONES --- */
+.cv-section {
+    padding: 30px;
+    border-bottom: 1px solid #eeeeee;
+}
+.cv-section h2 {
+    font-family: var(--fuente-titulos);
+    font-weight: 700;
+    color: var(--color-principal);
+    border-bottom: 3px solid var(--color-acento); 
+    padding-bottom: 5px;
+    margin-bottom: 25px;
+}
+.cv-section h3 {
+    color: var(--color-principal);
+}
+
+/* --- 3. DISEÑO DE COLUMNAS (Responsive) --- */
+.cv-columns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 20px;
+}
+.cv-column-half {
+    flex: 1 1 45%; 
+}
+@media (max-width: 768px) {
+    .cv-column-half {
+        flex: 1 1 100%; 
+    }
+}
+
+/* --- 4. HABILIDADES (Barras de Progreso) --- */
+.skill-item {
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+.skill-bar-bg {
+    background-color: #f1f1f1;
+    border-radius: 3px;
+    height: 10px;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+.skill-level {
+    background-color: var(--color-acento);
+    height: 100%;
+    border-radius: 3px;
+}
+
+/* --- 5. BOTÓN CTA --- */
+.cv-cta {
+    display: inline-block;
+    background-color: var(--color-acento);
+    color: var(--color-principal) !important; 
+    padding: 14px 35px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 700;
+    font-family: var(--fuente-titulos);
+    letter-spacing: 1px;
+    margin-top: 25px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+    transition: background-color 0.3s;
+}
+.cv-cta:hover {
+    background-color: #e08e00; 
+}

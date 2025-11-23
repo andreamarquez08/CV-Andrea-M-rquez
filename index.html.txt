@@ -1,0 +1,49 @@
+<head>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<a href="http://www.linkedin.com/in/andrea-marquez-sanchez-a52310275">
+			<svg aria-hidden="true" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"></path></svg>			</a>
+				<header>
+<img style="border-radius: 50%; width: 220px; height: 220px; object-fit: cover; display: block;" src="http://localhost/wordpress1/wp-content/uploads/2025/11/IMG_2468-1-Photoroom-1.png" alt="Andrea Márquez" />
+<h1 style="color: #ffffff !important; font-size: 2.5em; margin-top: 20px;">ANDREA MÁRQUEZ SÁNCHEZ</h1>
+<h3 style="color: #ffffff !important; font-weight: 400;">Marketing e Investigación de Mercados</h3>
+<p style="color: #ffffff !important;">📧 <a style="color: #f39c12; font-weight: bold;" href="mailto:andreamarquez003@gmail.com">andreamarquez003@gmail.com</a></p>
+</header>
+<section id="resumen">
+<h2>PERFIL ANALÍTICO Y ESTRATÉGICO</h2>
+<p>Estudiante de Marketing e Investigación de Mercados con un gran entusiasmo por el sector. Mi enfoque se centra en la analítica de datos y la estrategia digital. Tengo una gran capacidad analítica que puede interpretar datos y extraer conclusiones para la toma de decisiones, aplicando herramientas estadísticas.</p>
+<p>Conocimiento amplio sobre tendencias de mercado, comportamiento del consumidor, las 4 P's, estrategias de branding y posicionamiento, así como herramientas digitales para analizar y optimizar campañas. Soy una persona comprometida con la mejora continua, buscando activamente formación y actualización.</p>
+</section>
+<section id="proyectos">
+<h2>HABILIDADES Y EXPERIENCIA PRÁCTICA</h2>
+<h3>PROYECTOS ACADÉMICOS CLAVE</h3>
+<strong>Desarrollo de Campañas Integrales:</strong> Participación en multitud de proyectos académicos para desarrollar campañas de marketing, estudios de mercado y planificación de eventos.
+<strong>Investigación de Mercados:</strong> Habilidad en el análisis de datos para descubrir patrones y tendencias, y diseño de estrategias basadas en la investigación del mercado.
+<strong>Contenido y Visibilidad:</strong> Poseo conocimientos sobre redes sociales, email marketing y SEO para diseñar campañas de marketing digital que impulsen la visibilidad.
+<strong>Trade Marketing:</strong> Capacidad para la creación de planes de marketing, estrategias de las 4 P's y planes promocionales, incluyendo el uso del correo electrónico como herramienta de fidelización.
+<strong>Prototipado Web y UX/UI: </strong>Desarrollo de wireframes y prototipos interactivos en Figma y Justinmind enfocados en mejorar la usabilidad (UX) y la interfaz (UI) para proyectos de comercio electrónico.
+<strong>Arquitectura de la Información (AI):</strong> Diseño de estructuras de contenido y mapas de sitio optimizados para la navegación del usuario (IA), asegurando la eficiencia en la búsqueda de información.
+<strong>Desarrollo y Gestión en WordPress:</strong> Experiencia práctica en la instalación y gestión de sitios web en WordPress, incluyendo la aplicación de temas y estilos con código CSS para branding. 
+<h3>HARD SKILLS (Herramientas y Analítica)</h3>
+Análisis de Datos y Herramientas Estadísticas
+ 
+Hojas de Cálculo, Base de Datos y Procesadores de Texto
+ 
+SEO, Email MKT, Edición de Fotos y Contenido Digital
+ 
+<p style="margin-top: 20px;"><strong>Soft Skills: </strong>Gran capacidad de comunicación, cooperación, liderazgo y resolución de problemas.</p>
+</section>
+<section id="formacion">
+<h2>FORMACIÓN E IDIOMAS</h2>
+<h3>FORMACIÓN ACADÉMICA</h3>
+<strong>GRADO EN MARKETING E INVESTIGACIÓN DE MERCADOS</strong><br />Universidad de Cádiz (Septiembre 2022 - Actualidad)
+<strong>BACHILLERATO TECNOLÓGICO</strong><br />IES Casas Viejas (Septiembre 2019 - Junio 2021) 
+<h3>IDIOMAS</h3>
+Español (Nativo)
+ 
+Inglés (B2)
+ 
+Francés (A2)
+ 
+<strong>Otras Habilidades:</strong> Carnet de conducir B.
+</section>
